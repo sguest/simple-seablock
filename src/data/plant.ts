@@ -1,5 +1,7 @@
 const tree = data.raw.plant['tree-plant'];
 table.insert(tree.autoplace.tile_restriction, 'landfill');
+tree.growth_ticks = 5 * 60 * 60;
+tree.minable.results = [{ type: 'item', name: 'wood', amount: 20 }];
 
 const plant_flags: prototype.EntityPrototypeFlags = ['placeable-neutral', 'placeable-off-grid', 'breaths-air']
 
