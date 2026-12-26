@@ -148,10 +148,10 @@ data.extend([
     allow_productivity: false,
     ingredients: [
         { type: 'item', name: 'coal', amount: 20 },
-        { type: 'fluid', name: 'steam', amount: 50 },
+        { type: 'fluid', name: 'steam', amount: 50, fluidbox_index: 2 },
     ],
     results: [
-        { type: 'fluid', name: 'heavy-oil', amount_min: 25, amount_max: 25 }
+        { type: 'fluid', name: 'heavy-oil', amount_min: 25, amount_max: 25, fluidbox_index: 1 }
     ],
     surface_conditions: [{
         property: 'pressure',
