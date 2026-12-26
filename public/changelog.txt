@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.11.0
+Date: 2026-12-26
+  Features:
+    - rebalance wood, coal, and stone numbers
+  Bugfixes:
+    - limit input/output locations for crude coal liquefaction
+
+---------------------------------------------------------------------------------------------------
 Version: 1.10.2
 Date: 2026-11-14
   Bugfixes:
