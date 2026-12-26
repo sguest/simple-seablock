@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.11.0](https://github.com/sguest/simple-seablock/compare/simple-seablock-v1.10.2...simple-seablock-v1.11.0) (2026-12-26)
+
+
+### Features
+
+* rebalance wood, coal, and stone numbers ([#74](https://github.com/sguest/simple-seablock/issues/74)) ([e6d8ce1](https://github.com/sguest/simple-seablock/commit/e6d8ce1cc945425620b2995581223807a8fe8821))
+
+
+### Bugfixes
+
+* limit input/output locations for crude coal liquefaction ([#76](https://github.com/sguest/simple-seablock/issues/76)) ([bd08216](https://github.com/sguest/simple-seablock/commit/bd082168ad7cfca99268c7db834d74a02d018a32))
+
 ## [1.10.2](https://github.com/sguest/simple-seablock/compare/simple-seablock-v1.10.1...simple-seablock-v1.10.2) (2026-11-14)
 
 
