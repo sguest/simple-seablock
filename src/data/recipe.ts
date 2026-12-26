@@ -11,7 +11,7 @@ data.extend([
     ingredients: [{ type: 'item', name: 'wood', amount: 1 }],
     enabled: true,
     allow_productivity: true,
-    results: [{ type: 'item', name: 'coal', amount: 10 }],
+    results: [{ type: 'item', name: 'coal', amount: 1 }],
     auto_recycle: false,
     maximum_productivity: 9999,
 },
@@ -102,7 +102,7 @@ data.extend([
         { type: 'item', name: 'sediment', amount: 1 },
     ],
     results: [
-        { type: 'item', name: 'stone', amount_min: 15, amount_max: 30 },
+        { type: 'item', name: 'stone', amount_min: 6, amount_max: 12 },
     ],
     surface_conditions: [{
         property: 'pressure',

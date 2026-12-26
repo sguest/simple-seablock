@@ -13,6 +13,8 @@ foundationRecycling.results = [
     { type: 'item', name: 'steel-plate', amount: 1 },
 ];
 
+data.raw.recipe.landfill.ingredients = [{ type: 'item', name: 'stone', amount: 20 }];
+
 for(let [_, char] of pairs(data.raw.character)) {
     if(char.crafting_categories) {
         table.insert(char.crafting_categories, 'hand-crafting');
